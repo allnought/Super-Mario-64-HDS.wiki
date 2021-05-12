@@ -53,3 +53,27 @@ BSRGAN is a 4x model by cszn, Me putting it in this category will probably be pr
 ![](https://i.imgur.com/NaNWPLl.png)
 
 [Download!](https://github.com/cszn/BSRGAN)
+
+## Realistic Upscalers
+These upscalers upscale textures realistically, they're good for adding grain  and sharpening an image, but too much of them can cause textures that a too sharp, they work well in combination with the above upscalers though.
+
+### Sourcetex
+Sourcetex is a 4x upscaler by N00MKRAD, it's good for general grainy textures. It's good at adding detail and working on variety of different stuff, it is often too sharp though, and often reduces colours in textures down to colours in whatever its upscaling, rather than interpreting it as depth, so it sometimes flattens textures. It's a very powerful upscaler, but you must know how to use it properly for that to be the case.
+
+![](https://i.imgur.com/ablgUZm.png)
+
+[Download!](https://icedrive.net/1/16iYBDIPQa)
+
+### Superscale
+Superscale is a 4x/8x upscaler by N00MKRAD, it's designed for upscaling real world images, and is therefore not always the best for textures, but that and other factors in its nature causes it to be more smooth and abstract than other upscalers, which can be useful when creating extra details from nothing, or when you need something a bit smoother than the other upscalers provide.
+
+![](https://i.imgur.com/rpe2uZx.png)
+
+[Download!](https://icedrive.net/1/14BM8qlGO6)
+
+### Siax
+Siax is a 4x model by N00MKRAD, it's kind of like a fusion between superscale and sourcetex, it's not necessarily made for texture upscaling, but it's still good at it, while it also has many of the perks of Sueprscale. It's not very good at low res textures, but it can be combined with Sourcetex to use Sourcetex like upscaling while still preserving image depth.
+
+![Bad example but it is an example](https://i.imgur.com/E1M5bqo.png)
+
+[Download!](https://icedrive.net/1/dbwH3JSuiU)
